@@ -1,0 +1,1 @@
+pictures-basic-information-imageinfo
