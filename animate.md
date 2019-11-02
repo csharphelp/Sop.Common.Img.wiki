@@ -36,5 +36,19 @@ public void GetGifImage_Test()
     Assert.IsTrue(isExists, "文件存在");
 
 }
+/// <summary>
+/// 分解gif图片
+/// </summary>
+[Test]
+public void SetGifImage_Test()
+{
+    var isExists = File.Exists(imageGifPath);
+    Assert.IsTrue(isExists, "文件存在");
 
+    var success = ImgAnimate.Instance().SetGifImage(imageGifPath, outputFilePath, out var list);
+
+
+    Assert.AreEqual(list.Count, 3);
+    Assert.IsTrue(success, "成功");
+}
 ```
