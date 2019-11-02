@@ -17,7 +17,22 @@
 3. 分辨率不变
 4. 图片文件体积大幅减少，有助于节省 CDN 流量、提升用户体验
 
+### 示例代码
 
+
+```
+[Test]
+public void GetThumbnails_Tests()
+{
+      var isok = ImgLim.Instance().GetThumbnails(imagePath, outputFilePath);
+      Assert.IsTrue(isok, "成功");
+}
+
+
+
+```
+
+### 源码方法
 
 
 
